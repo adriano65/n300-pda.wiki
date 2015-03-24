@@ -1,4 +1,4 @@
-How to load linux
+How to load linux  
 1) Prepare an SD with three formatted partitions (first MUST be FAT32 type, swap adn ext3)  
 2) Copy the kernel images in first partition  
 3) Boot normally then launch haret.exe from SD (first partition)  
