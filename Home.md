@@ -8,6 +8,6 @@ How to load linux
 3) Boot normally then launch haret.exe from SD (first partition)  
 4) When the linux-system is up, log in as root  
 5) copy u-boot in nand flashcp  
-        "flashcp /boot/u-boot.nand-64M-300M-2 /dev/mtd0"  
+        "flashcp /boot/u-boot.nand-64M-300M /dev/mtd0"  
 
 Be careful: if loading u-boot fails you have to solder JTAG and recover N300
